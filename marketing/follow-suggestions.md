@@ -359,3 +359,17 @@ The daily comment-and-follow task adds new rows here and never suggests an accou
 | 2026-11-27 | Facebook | Alan Whitton, Big Cajun Man (search the name) | Long-running Canadian personal-finance blogger; check the Page is active | Hardbacon "Top 65 Money Influencers in Canada", updated Aug 2026 |
 | 2026-11-27 | Facebook | Romana King (search the name) | Same as today's Instagram | Hardbacon "Top 65 Money Influencers in Canada", updated Aug 2026 |
 | 2026-11-27 | Pinterest | Search "debt payoff snowball spreadsheet", "Canadian self-employed receipts organizer", "2027 monthly budget Google Sheets" → follow 3 active boards | No named Pinterest accounts in today's sources | — |
+| 2026-11-28 | Instagram | FP Canada (search the name) | National body for Canadian financial planners (CFP/QAFP); consumer money tips | Feedspot "30 Canada Financial Planning YouTubers in 2026", updated Jul 2026 (lists its channel) |
+| 2026-11-28 | Instagram | Danish Ghazi, CPA (search the name) | CPA and money coach; check the account is active | Feedspot "30 Canada Financial Planning YouTubers in 2026", updated Jul 2026 |
+| 2026-11-28 | Instagram | Canadian Whiteboard Finance (galencanadianfinance) | Canadian planner explaining money with whiteboard videos | Feedspot "30 Canada Financial Planning YouTubers in 2026", updated Jul 2026 (lists this Instagram) |
+| 2026-11-28 | TikTok | Danish Ghazi, CPA (search the name) | Same CPA as today's Instagram; check he's on TikTok | Feedspot "30 Canada Financial Planning YouTubers in 2026", updated Jul 2026 |
+| 2026-11-28 | TikTok | FP Canada (search the name) | Same org as today's Instagram; check it's on TikTok | Feedspot "30 Canada Financial Planning YouTubers in 2026", updated Jul 2026 |
+| 2026-11-28 | TikTok | Mydoh (@mydoh) | RBC's family money app; kids/teen money-literacy tips for parents | Mydoh "10 Top Financial Influencers Teens Should Follow" (its own handles), updated Feb 2024 |
+| 2026-11-28 | YouTube | Danish Ghazi (search the name) | CPA, money coach | Feedspot "30 Canada Financial Planning YouTubers in 2026", updated Jul 2026 |
+| 2026-11-28 | YouTube | FP Canada (search the name) | Same org as today's Instagram | Feedspot "30 Canada Financial Planning YouTubers in 2026", updated Jul 2026 |
+| 2026-11-28 | YouTube | PlanEasy (search the name) | Advice-only online financial planning, plain-language explainers | Feedspot "30 Canada Financial Planning YouTubers in 2026", updated Jul 2026 |
+| 2026-11-28 | YouTube | Canadian Whiteboard Finance (search the name) | Same as today's Instagram (small channel) | Feedspot "30 Canada Financial Planning YouTubers in 2026", updated Jul 2026 |
+| 2026-11-28 | Facebook | Canadian Whiteboard Finance (facebook.com/galencanadianfinance) | Same as today's Instagram | Feedspot "30 Canada Financial Planning YouTubers in 2026", updated Jul 2026 (lists this Page) |
+| 2026-11-28 | Facebook | FP Canada (search the name) | Same org as today's Instagram; check it has an active Page | Feedspot "30 Canada Financial Planning YouTubers in 2026", updated Jul 2026 |
+| 2026-11-28 | Facebook | PlanEasy (search the name) | Same as today's YouTube; check it has an active Page | Feedspot "30 Canada Financial Planning YouTubers in 2026", updated Jul 2026 |
+| 2026-11-28 | Pinterest | Search "GST HST quarterly filing reminder", "kids allowance tracker printable", "freelancer year-end income summary" → follow 3 active boards | No named Pinterest accounts in today's sources | — |
