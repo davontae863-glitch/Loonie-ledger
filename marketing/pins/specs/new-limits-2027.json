@@ -1,0 +1,42 @@
+{
+ "kicker": "New year · 2027 limits",
+ "title": [
+  "2027 limits:",
+  "what's posted so far"
+ ],
+ "titleHi": 1,
+ "titleSize": 80,
+ "lead": "CRA has posted some 2027 numbers. The 2027 TFSA limit isn't up yet.",
+ "blocks": [
+  {
+   "type": "example",
+   "title": "CRA limits, 2026 → 2027",
+   "rows": [
+    [
+     "RRSP dollar limit",
+     "$33,810 → $35,390"
+    ],
+    [
+     "CPP max pensionable earnings",
+     "$74,600 → $76,700"
+    ],
+    [
+     "TFSA annual limit",
+     "$7,000 → not posted yet"
+    ]
+   ],
+   "total": [
+    "Where to check",
+    "CRA \"What's new\" page"
+   ]
+  },
+  {
+   "type": "note",
+   "icon": "piggy",
+   "text": "New RRSP room: generally 18% of last year's earned income, up to the dollar limit."
+  }
+ ],
+ "ctaLead": "Log the room CRA gives you",
+ "cta": "TFSA/RRSP/FHSA Room Tracker",
+ "source": "CRA, 2026"
+}
