@@ -1,0 +1,30 @@
+{
+ "kicker": "Self-employed · Vehicle",
+ "title": [
+  "Drive for work?",
+  "Write down your odometer."
+ ],
+ "titleHi": 1,
+ "titleSize": 80,
+ "lead": "CRA asks for each vehicle's odometer reading at the start and end of your fiscal period. Calendar year? That's Dec 31.",
+ "blocks": [
+  {
+   "type": "checks",
+   "items": [
+    "Odometer at the start of the fiscal period",
+    "Odometer at the end of the fiscal period",
+    "Every business trip: date, destination, purpose, km",
+    "Changed cars? Note the date and odometer"
+   ]
+  },
+  {
+   "type": "note",
+   "icon": "car",
+   "text": "After one full-year logbook, a 3-month sample can work if it stays within 10%."
+  }
+ ],
+ "ctaLead": "Log trips, see your business-use %",
+ "cta": "Complete Bundle",
+ "source": "CRA, 2026",
+ "art": "year-end"
+}
